@@ -18,7 +18,7 @@
     "axios": "^1.20.0",
     "cross-spawn": "^7.0.6",
     "leaflet": "^1.9.4",
-    "minimatch": "^11.0.1",
+    "minimatch": "^11.0.25",
     "next": "^16.4.5",
     "picomatch": "^4.0.4",
     "react": "^19.2.3",
